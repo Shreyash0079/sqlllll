@@ -1,0 +1,14 @@
+# Ignore raw CSV data files (too large for GitHub)
+data/raw/*.csv
+data/processed/*.csv
+
+# Power BI files (can contain data)
+*.pbix
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+*.code-workspace
